@@ -59,18 +59,18 @@ This corner of AI-assisted work sits closer to licence law than most, so read th
 | Category | Entries |
 | --- | ---: |
 | [Game Decompilation](#game-decompilation) | 26 |
-| [Static Recompilation & Native Ports](#static-recompilation--native-ports) | 38 |
-| [Tooling & MCP](#tooling--mcp) | 15 |
+| [Static Recompilation & Native Ports](#static-recompilation--native-ports) | 39 |
+| [Tooling & MCP](#tooling--mcp) | 16 |
 | [Console & Firmware](#console--firmware) | 3 |
 | [Related Practices & Discussions](#related-practices--discussions) | 23 |
-| **Total** | **105** |
+| **Total** | **107** |
 
 Each entry lives in exactly one category, chosen by what the project is. The README is generated from the category files, so this page is always the current state of the list.
 
 ## Browse by category
 - [Game Decompilation](#game-decompilation) — 26 entries
-- [Static Recompilation & Native Ports](#static-recompilation--native-ports) — 38 entries
-- [Tooling & MCP](#tooling--mcp) — 15 entries
+- [Static Recompilation & Native Ports](#static-recompilation--native-ports) — 39 entries
+- [Tooling & MCP](#tooling--mcp) — 16 entries
 - [Console & Firmware](#console--firmware) — 3 entries
 - [Related Practices & Discussions](#related-practices--discussions) — 23 entries
 
@@ -151,6 +151,7 @@ What does not belong here: projects whose counter is byte-exact function matchin
 - [Link's Awakening](https://github.com/peiikai/LASRecomp) ![stars](https://img.shields.io/github/stars/peiikai/LASRecomp?style=flat-square&label=%E2%98%85) - Static recompilation: the Switch remake turned into native builds for macOS, Windows and Linux, with seventeen commit trailers in the last thirty.
 - [DRIG](https://github.com/PipeKnight/drig-race-driver) ![stars](https://img.shields.io/github/stars/PipeKnight/drig-race-driver?style=flat-square&label=%E2%98%85) - Native reimplementation: AI agents help translate Race Driver: GRID (2008) behaviour into Rust and Bevy, with recorded driving, AI and audio traces from the original and bit-exact comparisons of individual routines used to verify the result.
 - [Sonic the Hedgehog 2006](https://github.com/sonicnext-dev/MarathonRecomp) ![stars](https://img.shields.io/github/stars/sonicnext-dev/MarathonRecomp?style=flat-square&label=%E2%98%85) - Recompilation: the Xbox 360 version running on PC with no assets in the repository and the game read from the user's own disc, at seventeen commit trailers across the last thirty commits and no AI mention in the README.
+- [MacNativeGames](https://github.com/ly05010419/MacNativeGames) ![stars](https://img.shields.io/github/stars/ly05010419/MacNativeGames?style=flat-square&label=%E2%98%85) - Apple platforms: runs Tears of the Kingdom and Breath of the Wild from the user's own copies on Mac, iPhone and iPad, with no game content in a 12,983-file repository and twenty-six commit trailers in the last thirty.
 
 ### Tooling & MCP
 
@@ -172,6 +173,7 @@ What does not belong here: the decompilation or port projects themselves (see th
 - [Seep Reverse Lab](https://github.com/angusdevgo/Seep-Reverse-Lab) ![stars](https://img.shields.io/github/stars/angusdevgo/Seep-Reverse-Lab?style=flat-square&label=%E2%98%85) - Workbench: agent-native reverse engineering across platforms, with an authorisation-audit angle that checks for CWE-602 style trust boundaries rather than only reconstructing code.
 - [jshook](https://github.com/vmoranv/jshookmcp) ![stars](https://img.shields.io/github/stars/vmoranv/jshookmcp?style=flat-square&label=%E2%98%85) - JS and WASM workbench: for agents rather than people, hooking a page, capturing traffic, deobfuscating a bundle and disassembling WASM in one search-first workspace.
 - [OGhidra](https://github.com/llnl/OGhidra) ![stars](https://img.shields.io/github/stars/llnl/OGhidra?style=flat-square&label=%E2%98%85) - Ghidra bridge: connects language models to Ghidra's analysis so binaries are examined through the same database the analyst uses, from a national laboratory rather than a hobby repo.
+- [Open ReverseLab](https://github.com/LING71671/open-reverselab) ![stars](https://img.shields.io/github/stars/LING71671/open-reverselab?style=flat-square&label=%E2%98%85) - Workspace: target-based reverse engineering with red, blue or both agents working in parallel alongside a knowledge base and MCP - the attacker-and-defender split applied to analysis rather than to security.
 
 ### Console & Firmware
 
