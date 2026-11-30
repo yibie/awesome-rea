@@ -58,18 +58,18 @@ This corner of AI-assisted work sits closer to licence law than most, so read th
 
 | Category | Entries |
 | --- | ---: |
-| [Game Decompilation](#game-decompilation) | 26 |
-| [Static Recompilation & Native Ports](#static-recompilation--native-ports) | 39 |
+| [Game Decompilation](#game-decompilation) | 27 |
+| [Static Recompilation & Native Ports](#static-recompilation--native-ports) | 40 |
 | [Tooling & MCP](#tooling--mcp) | 16 |
 | [Console & Firmware](#console--firmware) | 3 |
 | [Related Practices & Discussions](#related-practices--discussions) | 23 |
-| **Total** | **107** |
+| **Total** | **109** |
 
 Each entry lives in exactly one category, chosen by what the project is. The README is generated from the category files, so this page is always the current state of the list.
 
 ## Browse by category
-- [Game Decompilation](#game-decompilation) — 26 entries
-- [Static Recompilation & Native Ports](#static-recompilation--native-ports) — 39 entries
+- [Game Decompilation](#game-decompilation) — 27 entries
+- [Static Recompilation & Native Ports](#static-recompilation--native-ports) — 40 entries
 - [Tooling & MCP](#tooling--mcp) — 16 entries
 - [Console & Firmware](#console--firmware) — 3 entries
 - [Related Practices & Discussions](#related-practices--discussions) — 23 entries
@@ -107,6 +107,7 @@ What does not belong here: ports that do not claim byte-matching (see Static Rec
 - [Wii Sports](https://github.com/doldecomp/ogws) ![stars](https://img.shields.io/github/stars/doldecomp/ogws?style=flat-square&label=%E2%98%85) - Matching decompilation: Wii Sports at 35.03 percent of code matched, 5,968 of 14,122 functions and 37.6 percent of data on its decomp.dev page, with twelve commit trailers across the last thirty commits.
 - [OpenRAC](https://github.com/OpenRAC/OpenRAC) ![stars](https://img.shields.io/github/stars/OpenRAC/OpenRAC?style=flat-square&label=%E2%98%85) - Decompilation and port: the Ratchet & Clank series rebuilt to matching C++ with a PC port alongside it, 4,030 files at CC0-style openness and six commit trailers in the last thirty.
 - [Breath of the Wild](https://github.com/zeldaret/botw) ![stars](https://img.shields.io/github/stars/zeldaret/botw?style=flat-square&label=%E2%98%85) - Decompilation: the 7,901-file project for BOTW, with eight commit trailers in the last thirty commits - the same signal that put Mario Kart 64 in - in a repository whose README never mentions AI.
+- [Paper Mario](https://github.com/pmret/papermario) ![stars](https://img.shields.io/github/stars/pmret/papermario?style=flat-square&label=%E2%98%85) - Decompilation: the N64 Paper Mario at 6,454 files, with fifteen commit trailers in the last thirty - a large project where AI participation appears only in the commit history.
 
 ### Static Recompilation & Native Ports
 
@@ -152,6 +153,7 @@ What does not belong here: projects whose counter is byte-exact function matchin
 - [DRIG](https://github.com/PipeKnight/drig-race-driver) ![stars](https://img.shields.io/github/stars/PipeKnight/drig-race-driver?style=flat-square&label=%E2%98%85) - Native reimplementation: AI agents help translate Race Driver: GRID (2008) behaviour into Rust and Bevy, with recorded driving, AI and audio traces from the original and bit-exact comparisons of individual routines used to verify the result.
 - [Sonic the Hedgehog 2006](https://github.com/sonicnext-dev/MarathonRecomp) ![stars](https://img.shields.io/github/stars/sonicnext-dev/MarathonRecomp?style=flat-square&label=%E2%98%85) - Recompilation: the Xbox 360 version running on PC with no assets in the repository and the game read from the user's own disc, at seventeen commit trailers across the last thirty commits and no AI mention in the README.
 - [MacNativeGames](https://github.com/ly05010419/MacNativeGames) ![stars](https://img.shields.io/github/stars/ly05010419/MacNativeGames?style=flat-square&label=%E2%98%85) - Apple platforms: runs Tears of the Kingdom and Breath of the Wild from the user's own copies on Mac, iPhone and iPad, with no game content in a 12,983-file repository and twenty-six commit trailers in the last thirty.
+- [God of War](https://github.com/KIexster/god-of-war-recomp) ![stars](https://img.shields.io/github/stars/KIexster/god-of-war-recomp?style=flat-square&label=%E2%98%85) - Static recompilation: the PS2 God of War running natively on PC, with thirty-four commit trailers across the last thirty commits and no AI mention in the README.
 
 ### Tooling & MCP
 
