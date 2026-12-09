@@ -59,17 +59,17 @@ This corner of AI-assisted work sits closer to licence law than most, so read th
 | Category | Entries |
 | --- | ---: |
 | [Game Decompilation](#game-decompilation) | 29 |
-| [Static Recompilation & Native Ports](#static-recompilation--native-ports) | 41 |
+| [Static Recompilation & Native Ports](#static-recompilation--native-ports) | 43 |
 | [Tooling & MCP](#tooling--mcp) | 16 |
 | [Console & Firmware](#console--firmware) | 3 |
 | [Related Practices & Discussions](#related-practices--discussions) | 23 |
-| **Total** | **112** |
+| **Total** | **114** |
 
 Each entry lives in exactly one category, chosen by what the project is. The README is generated from the category files, so this page is always the current state of the list.
 
 ## Browse by category
 - [Game Decompilation](#game-decompilation) — 29 entries
-- [Static Recompilation & Native Ports](#static-recompilation--native-ports) — 41 entries
+- [Static Recompilation & Native Ports](#static-recompilation--native-ports) — 43 entries
 - [Tooling & MCP](#tooling--mcp) — 16 entries
 - [Console & Firmware](#console--firmware) — 3 entries
 - [Related Practices & Discussions](#related-practices--discussions) — 23 entries
@@ -157,6 +157,8 @@ What does not belong here: projects whose counter is byte-exact function matchin
 - [MacNativeGames](https://github.com/ly05010419/MacNativeGames) ![stars](https://img.shields.io/github/stars/ly05010419/MacNativeGames?style=flat-square&label=%E2%98%85) - Apple platforms: runs Tears of the Kingdom and Breath of the Wild from the user's own copies on Mac, iPhone and iPad, with no game content in a 12,983-file repository and twenty-six commit trailers in the last thirty.
 - [God of War](https://github.com/KIexster/god-of-war-recomp) ![stars](https://img.shields.io/github/stars/KIexster/god-of-war-recomp?style=flat-square&label=%E2%98%85) - Static recompilation: the PS2 God of War running natively on PC, with thirty-four commit trailers across the last thirty commits and no AI mention in the README.
 - [Child of Eden](https://github.com/psyrax/child-of-eden-recomp) ![stars](https://img.shields.io/github/stars/psyrax/child-of-eden-recomp?style=flat-square&label=%E2%98%85) - Static recompilation: an AI coding agent directed by one person recompiles the Xbox 360 game into a native Linux program on rexglue-sdk and writes the hooks, runtime patches and test tools, verified by a scripted bot that has to finish all six archives at 60 fps without a crash, frame-time logs compared before and after each change, and a person playing the result on a ROG Ally.
+- [Need for Speed macOS ARM64 recompilations](https://github.com/007hacky007/nfs-most-wanted-macos-arm64) ![stars](https://img.shields.io/github/stars/007hacky007/nfs-most-wanted-macos-arm64?style=flat-square&label=%E2%98%85) - Static recompilation: one author's family of native Apple Silicon builds of Most Wanted (2005), [High Stakes](https://github.com/007hacky007/need-for-speed-4-macos-arm64) and [Porsche Unleashed](https://github.com/007hacky007/nfs-porsche-macos-arm64) that lift the supported x86 PC executable to C and compile it to ARM64 with Metal rendering, with AI coding agents implementing the work from plans committed under `docs/superpowers` in the Most Wanted and High Stakes repositories, gated by a required size and SHA-256 match of the user's extracted game files against one documented release (per file for Most Wanted, an aggregate fingerprint for the other two) before anything is translated, plus a Most Wanted test matrix that separates the complete four-ISO-to-app build and native race runs from inputs checked only as far as extraction.
+- [gearhead-garage-macos-arm64](https://github.com/007hacky007/gearhead-garage-macos-arm64) ![stars](https://img.shields.io/github/stars/007hacky007/gearhead-garage-macos-arm64?style=flat-square&label=%E2%98%85) - Native port: an AI coding agent, directed by the author, statically recompiled Snap-on Gearhead Garage (1999, Windows) and its two video drivers to C for a native Apple Silicon macOS app and wrote its DirectDraw, Direct3D 5-on-Metal and DirectSound 3D runtime, verified by requiring the player's own copy to match a SHA-256 manifest of all 122 game files and by scripted-input runs whose captured frames were checked screen by screen, with a full job, the Car Lot and the Auction listed as not yet tested.
 
 ### Tooling & MCP
 
