@@ -58,17 +58,17 @@ This corner of AI-assisted work sits closer to licence law than most, so read th
 
 | Category | Entries |
 | --- | ---: |
-| [Game Decompilation](#game-decompilation) | 27 |
+| [Game Decompilation](#game-decompilation) | 29 |
 | [Static Recompilation & Native Ports](#static-recompilation--native-ports) | 40 |
 | [Tooling & MCP](#tooling--mcp) | 16 |
 | [Console & Firmware](#console--firmware) | 3 |
 | [Related Practices & Discussions](#related-practices--discussions) | 23 |
-| **Total** | **109** |
+| **Total** | **111** |
 
 Each entry lives in exactly one category, chosen by what the project is. The README is generated from the category files, so this page is always the current state of the list.
 
 ## Browse by category
-- [Game Decompilation](#game-decompilation) — 27 entries
+- [Game Decompilation](#game-decompilation) — 29 entries
 - [Static Recompilation & Native Ports](#static-recompilation--native-ports) — 40 entries
 - [Tooling & MCP](#tooling--mcp) — 16 entries
 - [Console & Firmware](#console--firmware) — 3 entries
@@ -108,6 +108,8 @@ What does not belong here: ports that do not claim byte-matching (see Static Rec
 - [OpenRAC](https://github.com/OpenRAC/OpenRAC) ![stars](https://img.shields.io/github/stars/OpenRAC/OpenRAC?style=flat-square&label=%E2%98%85) - Decompilation and port: the Ratchet & Clank series rebuilt to matching C++ with a PC port alongside it, 4,030 files at CC0-style openness and six commit trailers in the last thirty.
 - [Breath of the Wild](https://github.com/zeldaret/botw) ![stars](https://img.shields.io/github/stars/zeldaret/botw?style=flat-square&label=%E2%98%85) - Decompilation: the 7,901-file project for BOTW, with eight commit trailers in the last thirty commits - the same signal that put Mario Kart 64 in - in a repository whose README never mentions AI.
 - [Paper Mario](https://github.com/pmret/papermario) ![stars](https://img.shields.io/github/stars/pmret/papermario?style=flat-square&label=%E2%98%85) - Decompilation: the N64 Paper Mario at 6,454 files, with fifteen commit trailers in the last thirty - a large project where AI participation appears only in the commit history.
+- [decompdecomp](https://github.com/n-delic/decompdecomp) ![stars](https://img.shields.io/github/stars/n-delic/decompdecomp?style=flat-square&label=%E2%98%85) - Decompilation app: helper agents write the C or C++, the game's own compiler builds it, and a function is accepted only when the object is byte-identical to the original, with the export rebuilding the game.
+- [Pokémon Colosseum (Decomp Robot)](https://github.com/Decomp-Robot/pokemon-colosseum) ![stars](https://img.shields.io/github/stars/Decomp-Robot/pokemon-colosseum?style=flat-square&label=%E2%98%85) - Decompilation: every commit arrives from a `decomp-robot[bot]` account with an `Agent-Role:` trailer, and each function is accepted only on a byte match through decomp-toolkit, now 1,365 of 6,903 functions matched.
 
 ### Static Recompilation & Native Ports
 
