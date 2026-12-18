@@ -59,17 +59,17 @@ This corner of AI-assisted work sits closer to licence law than most, so read th
 | Category | Entries |
 | --- | ---: |
 | [Game Decompilation](#game-decompilation) | 29 |
-| [Static Recompilation & Native Ports](#static-recompilation--native-ports) | 43 |
+| [Static Recompilation & Native Ports](#static-recompilation--native-ports) | 44 |
 | [Tooling & MCP](#tooling--mcp) | 16 |
 | [Console & Firmware](#console--firmware) | 3 |
 | [Related Practices & Discussions](#related-practices--discussions) | 23 |
-| **Total** | **114** |
+| **Total** | **115** |
 
 Each entry lives in exactly one category, chosen by what the project is. The README is generated from the category files, so this page is always the current state of the list.
 
 ## Browse by category
 - [Game Decompilation](#game-decompilation) — 29 entries
-- [Static Recompilation & Native Ports](#static-recompilation--native-ports) — 43 entries
+- [Static Recompilation & Native Ports](#static-recompilation--native-ports) — 44 entries
 - [Tooling & MCP](#tooling--mcp) — 16 entries
 - [Console & Firmware](#console--firmware) — 3 entries
 - [Related Practices & Discussions](#related-practices--discussions) — 23 entries
@@ -159,6 +159,7 @@ What does not belong here: projects whose counter is byte-exact function matchin
 - [Child of Eden](https://github.com/psyrax/child-of-eden-recomp) ![stars](https://img.shields.io/github/stars/psyrax/child-of-eden-recomp?style=flat-square&label=%E2%98%85) - Static recompilation: an AI coding agent directed by one person recompiles the Xbox 360 game into a native Linux program on rexglue-sdk and writes the hooks, runtime patches and test tools, verified by a scripted bot that has to finish all six archives at 60 fps without a crash, frame-time logs compared before and after each change, and a person playing the result on a ROG Ally.
 - [Need for Speed macOS ARM64 recompilations](https://github.com/007hacky007/nfs-most-wanted-macos-arm64) ![stars](https://img.shields.io/github/stars/007hacky007/nfs-most-wanted-macos-arm64?style=flat-square&label=%E2%98%85) - Static recompilation: one author's family of native Apple Silicon builds of Most Wanted (2005), [High Stakes](https://github.com/007hacky007/need-for-speed-4-macos-arm64) and [Porsche Unleashed](https://github.com/007hacky007/nfs-porsche-macos-arm64) that lift the supported x86 PC executable to C and compile it to ARM64 with Metal rendering, with AI coding agents implementing the work from plans committed under `docs/superpowers` in the Most Wanted and High Stakes repositories, gated by a required size and SHA-256 match of the user's extracted game files against one documented release (per file for Most Wanted, an aggregate fingerprint for the other two) before anything is translated, plus a Most Wanted test matrix that separates the complete four-ISO-to-app build and native race runs from inputs checked only as far as extraction.
 - [gearhead-garage-macos-arm64](https://github.com/007hacky007/gearhead-garage-macos-arm64) ![stars](https://img.shields.io/github/stars/007hacky007/gearhead-garage-macos-arm64?style=flat-square&label=%E2%98%85) - Native port: an AI coding agent, directed by the author, statically recompiled Snap-on Gearhead Garage (1999, Windows) and its two video drivers to C for a native Apple Silicon macOS app and wrote its DirectDraw, Direct3D 5-on-Metal and DirectSound 3D runtime, verified by requiring the player's own copy to match a SHA-256 manifest of all 122 game files and by scripted-input runs whose captured frames were checked screen by screen, with a full job, the Car Lot and the Auction listed as not yet tested.
+- [PipeKnight PS2 racing recompilations](https://github.com/PipeKnight/tokyo-xtreme-racer-3) ![stars](https://img.shields.io/github/stars/PipeKnight/tokyo-xtreme-racer-3?style=flat-square&label=%E2%98%85) - Static recompilation: coding agents help adapt ps2-native-recomp to nine racing games, with scripted checks in Tokyo Xtreme Racer 3 that compare battle results and verify that the same car and credits return after a save and restart.
 
 ### Tooling & MCP
 
