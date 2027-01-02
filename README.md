@@ -60,17 +60,17 @@ This corner of AI-assisted work sits closer to licence law than most, so read th
 | --- | ---: |
 | [Game Decompilation](#game-decompilation) | 29 |
 | [Static Recompilation & Native Ports](#static-recompilation--native-ports) | 43 |
-| [Tooling & MCP](#tooling--mcp) | 16 |
+| [Tooling & MCP](#tooling--mcp) | 17 |
 | [Console & Firmware](#console--firmware) | 3 |
 | [Related Practices & Discussions](#related-practices--discussions) | 23 |
-| **Total** | **114** |
+| **Total** | **115** |
 
 Each entry lives in exactly one category, chosen by what the project is. The README is generated from the category files, so this page is always the current state of the list.
 
 ## Browse by category
 - [Game Decompilation](#game-decompilation) — 29 entries
 - [Static Recompilation & Native Ports](#static-recompilation--native-ports) — 43 entries
-- [Tooling & MCP](#tooling--mcp) — 16 entries
+- [Tooling & MCP](#tooling--mcp) — 17 entries
 - [Console & Firmware](#console--firmware) — 3 entries
 - [Related Practices & Discussions](#related-practices--discussions) — 23 entries
 
@@ -181,6 +181,7 @@ What does not belong here: the decompilation or port projects themselves (see th
 - [jshook](https://github.com/vmoranv/jshookmcp) ![stars](https://img.shields.io/github/stars/vmoranv/jshookmcp?style=flat-square&label=%E2%98%85) - JS and WASM workbench: for agents rather than people, hooking a page, capturing traffic, deobfuscating a bundle and disassembling WASM in one search-first workspace.
 - [OGhidra](https://github.com/llnl/OGhidra) ![stars](https://img.shields.io/github/stars/llnl/OGhidra?style=flat-square&label=%E2%98%85) - Ghidra bridge: connects language models to Ghidra's analysis so binaries are examined through the same database the analyst uses, from a national laboratory rather than a hobby repo.
 - [Open ReverseLab](https://github.com/LING71671/open-reverselab) ![stars](https://img.shields.io/github/stars/LING71671/open-reverselab?style=flat-square&label=%E2%98%85) - Workspace: target-based reverse engineering with red, blue or both agents working in parallel alongside a knowledge base and MCP - the attacker-and-defender split applied to analysis rather than to security.
+- [CloneLab](https://github.com/HediBannour/clonelab) ![stars](https://img.shields.io/github/stars/HediBannour/clonelab?style=flat-square&label=%E2%98%85) - Tooling: an agent turns a HAR recording of a web app into an API contract, a typed client and a mock server written from nothing; every recorded route is then called, and called wrongly, and has to answer with the recorded status, type and fields before the result gets a score.
 
 ### Console & Firmware
 
